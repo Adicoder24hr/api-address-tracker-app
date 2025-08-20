@@ -98,6 +98,7 @@ body main .ip-address .data-container .box .para {
 }
 body main .ip-address .data-container .box .data {
   color: hsl(0, 0%, 17%);
+  text-align: center;
 }
 body main .map {
   width: 100%;
@@ -162,6 +163,7 @@ body main .map {
   }
   body main .ip-address .data-container .box .data {
     font-size: 1.375rem !important;
+    text-align: left;
   }
   body main .ip-address .search-bar {
     display: flex;
