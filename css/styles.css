@@ -47,6 +47,7 @@ body main .ip-address .search-bar {
   width: 100%;
   display: flex;
   gap: 0;
+  cursor: pointer;
 }
 body main .ip-address .search-bar .search {
   width: 80%;
@@ -57,6 +58,7 @@ body main .ip-address .search-bar .search {
   font-size: 20px;
   color: hsl(0, 0%, 17%);
   font-weight: 400;
+  cursor: pointer;
 }
 body main .ip-address .search-bar .search-btn {
   width: 20%;
@@ -64,6 +66,7 @@ body main .ip-address .search-bar .search-btn {
   border: 1px solid;
   border-top-right-radius: 1.25rem;
   border-bottom-right-radius: 1.25rem;
+  cursor: pointer;
 }
 body main .ip-address .search-bar .search-btn:hover {
   background-color: hsl(0, 0%, 17%);

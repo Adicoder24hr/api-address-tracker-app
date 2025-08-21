@@ -4,7 +4,14 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
     attribution: '&copy; openStreetMap contributors'
 }).addTo(map);
 
-let marker = L.marker([0,0]).addTo(map);
+const customIcon = L.icon({
+    iconUrl: '/images/icon-location.svg',
+    iconSize: [40, 40],
+    iconAnchor: [20, 40],
+    popupAnchor: [0,-40]
+})
+
+let marker = L.marker([0,0], {icon: customIcon}).addTo(map);
 
 
 async function fetchData(ipAddress){
